@@ -1,0 +1,272 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+        content="width=device-width, initial-scale=1.0">
+
+    <title>GameZone | Login</title>
+
+    <link rel="stylesheet" href="auth.css">
+</head>
+
+<body>
+
+    <div class="auth-container">
+
+        <div class="auth-banner">
+
+            <div class="banner-overlay"></div>
+
+            <div class="banner-content">
+
+                <h1>GAMEZONE</h1>
+
+                <p class="banner-tag">
+                    YOUR GAME. YOUR GLORY.
+                </p>
+
+                <h2>
+                    ENTER THE<br>
+                    WORLD OF<br>
+                    GAMING.
+                </h2>
+
+                <p class="banner-description">
+                    Compete with players, join tournaments
+                    and climb the leaderboards.
+                </p>
+
+                <div class="banner-stats">
+
+                    <div>
+                        <h3>10K+</h3>
+                        <small>Players</small>
+                    </div>
+
+                    <div>
+                        <h3>500+</h3>
+                        <small>Tournaments</small>
+                    </div>
+
+                    <div>
+                        <h3>24/7</h3>
+                        <small>Gaming</small>
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+        <div class="auth-form-container">
+
+            <div class="auth-form">
+
+                <div class="form-logo">
+                    <span>⚡</span> GAMEZONE
+                </div>
+
+
+                <!-- LOGIN FORM -->
+
+                <div id="loginForm">
+
+                    <p class="welcome-text">
+                        WELCOME BACK
+                    </p>
+
+                    <h1>Login to your account</h1>
+
+                    <p class="form-description">
+                        Enter your details to continue gaming.
+                    </p>
+
+                    <form id="login">
+
+                        <label for="loginEmail">
+                            Email Address
+                        </label>
+
+                        <input
+                            type="email"
+                            id="loginEmail"
+                            placeholder="Enter your email"
+                            required
+                        >
+
+                        <label for="loginPassword">
+                            Password
+                        </label>
+
+                        <div class="password-box">
+
+                            <input
+                                type="password"
+                                id="loginPassword"
+                                placeholder="Enter your password"
+                                required
+                            >
+
+                            <button
+                                type="button"
+                                class="toggle-password"
+                                data-target="loginPassword"
+                            >
+                                Show
+                            </button>
+
+                        </div>
+
+                        <div class="form-options">
+
+                            <label class="remember">
+                                <input type="checkbox">
+                                Remember me
+                            </label>
+
+                            <a href="#" id="forgotPassword">
+                                Forgot password?
+                            </a>
+
+                        </div>
+
+                        <button type="submit" class="submit-btn">
+                            LOGIN →
+                        </button>
+
+                    </form>
+
+                    <p class="switch-text">
+                        Don't have an account?
+
+                        <a href="#" id="showRegister">
+                            Create Account
+                        </a>
+                    </p>
+
+                </div>
+
+
+                <!-- REGISTER FORM -->
+
+                <div id="registerForm" class="hidden">
+
+                    <p class="welcome-text">
+                        JOIN GAMEZONE
+                    </p>
+
+                    <h1>Create your account</h1>
+
+                    <p class="form-description">
+                        Become part of the gaming community.
+                    </p>
+
+                    <form id="register">
+
+                        <label for="registerUsername">
+                            Username
+                        </label>
+
+                        <input
+                            type="text"
+                            id="registerUsername"
+                            placeholder="Choose a username"
+                            minlength="3"
+                            required
+                        >
+
+                        <label for="registerEmail">
+                            Email Address
+                        </label>
+
+                        <input
+                            type="email"
+                            id="registerEmail"
+                            placeholder="Enter your email"
+                            required
+                        >
+
+                        <label for="registerPassword">
+                            New Password
+                        </label>
+
+                        <div class="password-box">
+
+                            <input
+                                type="password"
+                                id="registerPassword"
+                                placeholder="Create a password"
+                                minlength="8"
+                                required
+                            >
+
+                            <button
+                                type="button"
+                                class="toggle-password"
+                                data-target="registerPassword"
+                            >
+                                Show
+                            </button>
+
+                        </div>
+
+                        <label for="confirmPassword">
+                            Confirm Password
+                        </label>
+
+                        <div class="password-box">
+
+                            <input
+                                type="password"
+                                id="confirmPassword"
+                                placeholder="Confirm your password"
+                                required
+                            >
+
+                            <button
+                                type="button"
+                                class="toggle-password"
+                                data-target="confirmPassword"
+                            >
+                                Show
+                            </button>
+
+                        </div>
+
+                        <button type="submit" class="submit-btn">
+                            CREATE ACCOUNT →
+                        </button>
+
+                    </form>
+
+                    <p class="switch-text">
+                        Already have an account?
+
+                        <a href="#" id="showLogin">
+                            Login
+                        </a>
+                    </p>
+
+                </div>
+
+                <p id="authMessage" class="auth-message"
+                    role="status" aria-live="polite"></p>
+
+                <div class="form-footer">
+                    © 2026 GAMEZONE. ALL RIGHTS RESERVED.
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+    <script src="auth.js"></script>
+
+</body>
+</html>

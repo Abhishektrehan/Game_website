@@ -1,0 +1,458 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>GameZone | Gaming Dashboard</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<div class="dashboard">
+    <aside class="sidebar">
+        <div class="logo">
+            <span>⚡</span> GAMEZONE
+        </div>
+
+        <button class="browse-btn">🎮 Browse Games</button>
+
+        <p class="side-heading">NAVIGATE</p>
+
+        <nav>
+            <a href="#" class="active">⌂ Dashboard</a>
+            <a href="#tournaments">🏆 Tournaments</a>
+            <a href="#">🎁 Lucky Draw</a>
+            <a href="#leaderboard">🥇 Leaderboards</a>
+            <a href="#">💰 $1 Day</a>
+        </nav>
+
+        <p class="side-heading">PLACEHOLDER</p>
+
+        <nav>
+            <a href="#">🔔 Notifications</a>
+            <a href="#">🎖 Rewards</a>
+            <a href="#">💎 Marketplace</a>
+            <a href="#">📚 My Library</a>
+        </nav>
+
+        <p class="side-heading">GET HELP</p>
+
+        <nav>
+            <a href="#">🎧 Support</a>
+        </nav>
+
+        <div class="quests">
+            <h4>Active Quests</h4>
+            <p>☑ Verify your E-Mail</p>
+            <small>+100 gems</small>
+            <p>☑ Make 3 friends</p>
+            <small>+150 gems</small>
+        </div>
+
+        <!-- PLAYER PROFILE -->
+        <div class="profile">
+
+            <img
+                src="https://images.unsplash.com/photo-1535713875002-d1d0cf377fde?w=100"
+                alt="Player profile"
+                class="profile-image"
+            >
+
+            <div>
+                <h4 id="dashboardUsername">Player One</h4>
+                <small>Level 15</small>
+            </div>
+
+            <button onclick="logout()" class="logout-btn" title="Logout">
+                ↪
+            </button>
+
+        </div>
+
+    </aside>
+
+
+    <!-- MAIN CONTENT -->
+    <main class="main-content">
+
+        <header class="topbar">
+
+            <input
+                type="text"
+                id="searchInput"
+                placeholder="🔍 Search games, tournaments..."
+            >
+
+            <div class="top-info">
+                <span>💎 158 Gems</span>
+                <span>🌐 ENG</span>
+
+                <img
+                    src="https://images.unsplash.com/photo-1535713875002-d1d0cf377fde?w=100"
+                    alt="Profile"
+                    class="top-avatar"
+                >
+            </div>
+
+        </header>
+
+
+        <!-- HERO SECTION -->
+        <section class="top-section">
+
+            <div class="hero">
+
+                <img
+                    src="https://images.unsplash.com/photo-1542751371-adc38448a05e?w=1200"
+                    alt="Esports gaming arena"
+                    class="hero-image"
+                >
+
+                <div class="hero-overlay"></div>
+
+                <div class="hero-content">
+
+                    <span class="hero-label">WEEKLY CHALLENGE</span>
+
+                    <p class="eyebrow">BIG WINS INCOMING</p>
+
+                    <h1>
+                        Our biggest earning
+                        competition yet!
+                    </h1>
+
+                    <p>
+                        Join the ultimate gaming tournament
+                        and compete for amazing rewards.
+                    </p>
+
+                    <button onclick="showMessage('Tournament coming soon!')">
+                        Explore Tournament →
+                    </button>
+
+                </div>
+
+            </div>
+
+
+            <!-- LEADERBOARD -->
+            <div class="leaderboard" id="leaderboard">
+
+                <div class="section-title">
+                    <h2>Leaderboards</h2>
+                    <p>Earn unique prizes every week.</p>
+                </div>
+
+                <div class="player">
+
+                    <img
+                        src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?w=100"
+                        alt="Mamang Ironman"
+                        class="player-avatar"
+                    >
+
+                    <div class="player-info">
+                        <h4>Mamang Ironman</h4>
+                        <small>156 Points</small>
+                    </div>
+
+                    <span class="game-tag">APEX</span>
+
+                </div>
+
+                <div class="player">
+
+                    <img
+                        src="https://images.unsplash.com/photo-1534528741775-53994a69daeb?w=100"
+                        alt="TinyToolsTea"
+                        class="player-avatar"
+                    >
+
+                    <div class="player-info">
+                        <h4>TinyToolsTea</h4>
+                        <small>121 Points</small>
+                    </div>
+
+                    <span class="game-tag fortnite">FORTNITE</span>
+
+                </div>
+
+                <div class="player">
+
+                    <img
+                        src="https://images.unsplash.com/photo-1506794778202-cad84cf45f1d?w=100"
+                        alt="Jevarez"
+                        class="player-avatar"
+                    >
+
+                    <div class="player-info">
+                        <h4>Jevarez</h4>
+                        <small>98 Points</small>
+                    </div>
+
+                    <span class="game-tag warzone">WARZONE</span>
+
+                </div>
+
+                <button
+                    class="view-btn"
+                    onclick="showMessage('Full leaderboard coming soon!')"
+                >
+                    VIEW ALL LEADERBOARDS
+                </button>
+
+            </div>
+
+        </section>
+
+
+        <!-- TRENDING -->
+        <section class="trending">
+
+            <div class="countdown-section">
+
+                <p class="eyebrow">TRENDING</p>
+                <h2>$1 Day</h2>
+
+                <div class="countdown">
+
+                    <div>
+                        <h1 id="days">03</h1>
+                        <small>Days</small>
+                    </div>
+
+                    <div>
+                        <h1 id="hours">19</h1>
+                        <small>Hours</small>
+                    </div>
+
+                    <div>
+                        <h1 id="minutes">54</h1>
+                        <small>Minutes</small>
+                    </div>
+
+                </div>
+
+                <p class="countdown-text">
+                    UNTIL THE NEXT $1 DRAW
+                </p>
+
+                <div class="stats-card">
+                    <span>🏆</span>
+                    <div>
+                        <small>Total Winners</small>
+                        <h2>372</h2>
+                    </div>
+                </div>
+
+                <div class="stats-card">
+                    <span>💰</span>
+                    <div>
+                        <small>Amount Paid</small>
+                        <h2>$372</h2>
+                    </div>
+                </div>
+
+            </div>
+
+
+            <!-- TOURNAMENTS -->
+            <div class="tournament-section" id="tournaments">
+
+                <p class="eyebrow">TRENDING</p>
+                <h2>Upcoming Tournaments</h2>
+
+                <div class="tournament-grid">
+
+                    <!-- APEX CARD -->
+                    <div class="tournament-card">
+
+                        <div class="game-image">
+
+                            <img
+                                src="https://images.unsplash.com/photo-1593305841991-05c297ba4575?w=700"
+                                alt="Gaming computer setup"
+                                class="game-art"
+                            >
+
+                            <div class="image-overlay"></div>
+
+                            <div class="game-title">
+                                <h1>APEX</h1>
+                                <p>LEGENDS</p>
+                            </div>
+
+                        </div>
+
+                        <span class="game-category">🔴 Apex Legends</span>
+
+                        <h3>Apex Tournament</h3>
+
+                        <p>
+                            Join the Apex tournament and
+                            compete for amazing rewards.
+                        </p>
+
+                        <div class="card-footer">
+                            <span>Prize Pool <b>$1K</b></span>
+
+                            <button onclick="joinTournament('Apex')">
+                                →
+                            </button>
+                        </div>
+
+                    </div>
+
+
+                    <!-- WARZONE CARD -->
+                    <div class="tournament-card">
+
+                        <div class="game-image">
+
+                            <img
+                                src="https://images.unsplash.com/photo-1547394765-185e1e68f34e?w=700"
+                                alt="Gaming setup"
+                                class="game-art"
+                            >
+
+                            <div class="image-overlay"></div>
+
+                            <div class="game-title">
+                                <h1>WARZONE</h1>
+                                <p>CALL OF DUTY</p>
+                            </div>
+
+                        </div>
+
+                        <span class="game-category">🟡 COD Warzone</span>
+
+                        <h3>Warzone Royale</h3>
+
+                        <p>
+                            Join the Warzone tournament and
+                            compete for amazing rewards.
+                        </p>
+
+                        <div class="card-footer">
+                            <span>Prize Pool <b>$1K</b></span>
+
+                            <button onclick="joinTournament('Warzone')">
+                                →
+                            </button>
+                        </div>
+
+                    </div>
+
+
+                    <!-- FORTNITE CARD -->
+                    <div class="tournament-card">
+
+                        <div class="game-image">
+
+                            <img
+                                src="https://images.unsplash.com/photo-1511512578047-dfb367046420?w=700"
+                                alt="Gaming controller and computer"
+                                class="game-art"
+                            >
+
+                            <div class="image-overlay"></div>
+
+                            <div class="game-title">
+                                <h1>FORTNITE</h1>
+                                <p>COMPETITIVE</p>
+                            </div>
+
+                        </div>
+
+                        <span class="game-category">🟠 Fortnite</span>
+
+                        <h3>Competition Time</h3>
+
+                        <p>
+                            Join the Fortnite tournament and
+                            compete for amazing rewards.
+                        </p>
+
+                        <div class="card-footer">
+                            <span>Prize Pool <b>$1K</b></span>
+
+                            <button onclick="joinTournament('Fortnite')">
+                                →
+                            </button>
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+    </main>
+
+
+    <!-- CHAT PANEL -->
+    <aside class="chat-panel">
+
+        <h2>➜ 365 Chat</h2>
+
+        <div class="chat-messages" id="chatMessages">
+
+            <div class="message">
+                <b>Erik Padamans</b>
+                <small>1 min ago</small>
+                <p>Hey everyone!</p>
+            </div>
+
+            <div class="message">
+                <b>Zergusher99</b>
+                <small>2 min ago</small>
+                <p>Who wants to join my team?</p>
+            </div>
+
+            <div class="message">
+                <b>Random User</b>
+                <small>3 min ago</small>
+                <p>This design is looking very nice!</p>
+            </div>
+
+        </div>
+
+        <div class="chat-input">
+
+            <input
+                type="text"
+                id="chatInput"
+                placeholder="Write a comment..."
+            >
+
+            <button id="sendBtn">➤</button>
+
+        </div>
+
+    </aside>
+
+</div>
+
+
+<!-- IMAGE PREVIEW -->
+<div class="image-modal" id="imageModal">
+
+    <button class="close-modal" id="closeModal">✕</button>
+
+    <img src="" alt="Gaming artwork preview" id="modalImage">
+
+</div>
+
+
+<div id="toast"></div>
+
+
+<script src="script.js"></script>
+
+</body>
+</html>
